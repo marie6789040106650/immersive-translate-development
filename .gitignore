@@ -1,0 +1,67 @@
+# 操作系统生成的文件
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# 编辑器和IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# 临时文件
+*.tmp
+*.temp
+
+# 日志文件
+*.log
+
+# 依赖包目录 (如果将来使用npm)
+node_modules/
+npm-debug.log*
+
+# 构建输出 (如果将来有构建过程)
+dist/
+build/
+out/
+
+# 备份文件
+*.bak
+*.backup
+
+# 测试覆盖率报告
+coverage/
+
+# 环境变量文件
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# 包管理器锁文件 (如果存在)
+package-lock.json
+yarn.lock
+
+# WebStorm
+*.iml
+
+# 缓存目录
+.cache/
+.parcel-cache/
+
+# 可选的开发文件 (保留备份)
+# extracted_extension/  # 原始备份目录,通常应该保留
+
+# 开发时的临时测试文件
+test-extension/
+test-build/
+
+# Chrome扩展临时文件
+*.crx.tmp
+*.pem
